@@ -27,8 +27,8 @@
       "name": "Python",
       "category": "languages",
       "level": "Advanced",
-      "linesRaw": 469474,
-      "lines": "469K",
+      "linesRaw": 471552,
+      "lines": "472K",
       "linesPercentage": 7.2,
       "experience": "6 years",
       "projects": 35,
@@ -46,9 +46,9 @@
       "name": "Java",
       "category": "languages",
       "level": "Expert",
-      "linesRaw": 4096343,
+      "linesRaw": 4125797,
       "lines": "4.1M",
-      "linesPercentage": 62.6,
+      "linesPercentage": 62.7,
       "experience": "7 years",
       "projects": 45,
       "featured": true,
@@ -66,8 +66,8 @@
       "name": "JavaScript",
       "category": "languages",
       "level": "Advanced",
-      "linesRaw": 308011,
-      "lines": "308K",
+      "linesRaw": 311615,
+      "lines": "312K",
       "linesPercentage": 4.7,
       "experience": "5 years",
       "projects": 30,
@@ -331,7 +331,7 @@
         "devops",
         "scripting"
       ],
-      "linesRaw": 15769,
+      "linesRaw": 15905,
       "linesPercentage": 0.2
     },
     {
@@ -481,7 +481,7 @@
       ]
     }
   ],
-  "_clocSyncedAt": "2026-11-29T05:30:57.277Z",
-  "_clocTotalLines": 6543356,
+  "_clocSyncedAt": "2026-12-01T14:09:34.411Z",
+  "_clocTotalLines": 6578678,
   "_clocLanguages": 1576
 }
