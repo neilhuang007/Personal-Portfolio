@@ -6,16 +6,16 @@
     "followers": 6,
     "following": 4,
     "publicRepos": 50,
-    "privateRepos": 63,
+    "privateRepos": 62,
     "createdAt": "2022-04-01T02:54:00Z"
   },
   "stats": {
-    "totalRepos": 138,
+    "totalRepos": 137,
     "userCommits": 2800,
     "totalCommits": 6463,
-    "githubApiCommits": 46150,
+    "githubApiCommits": 46178,
     "totalLines": 6578678,
-    "totalBytes": 1897144102,
+    "totalBytes": 1896674278,
     "clocTotalLines": 6578678,
     "clocLanguageCount": 1576
   },
@@ -1601,44 +1601,44 @@
     {
       "name": "LLVM",
       "bytes": 499800960,
-      "percentage": 26.3,
+      "percentage": 26.4,
       "lines": 12495024
     },
     {
       "name": "C++",
-      "bytes": 460965541,
-      "percentage": 24.3,
-      "lines": 11524139
+      "bytes": 459256106,
+      "percentage": 24.2,
+      "lines": 11481403
     },
     {
       "name": "Java",
-      "bytes": 409260369,
+      "bytes": 410384886,
       "percentage": 21.6,
-      "lines": 10231509
+      "lines": 10259622
     },
     {
       "name": "C",
-      "bytes": 246547329,
+      "bytes": 246531134,
       "percentage": 13,
-      "lines": 6163683
+      "lines": 6163278
     },
     {
       "name": "Assembly",
       "bytes": 120453286,
-      "percentage": 6.3,
+      "percentage": 6.4,
       "lines": 3011332
     },
     {
       "name": "TypeScript",
-      "bytes": 37180734,
+      "bytes": 37254902,
       "percentage": 2,
-      "lines": 929518
+      "lines": 931373
     },
     {
       "name": "Python",
-      "bytes": 31122041,
+      "bytes": 31157383,
       "percentage": 1.6,
-      "lines": 778051
+      "lines": 778935
     },
     {
       "name": "MLIR",
@@ -1648,15 +1648,15 @@
     },
     {
       "name": "HTML",
-      "bytes": 16523141,
+      "bytes": 16517034,
       "percentage": 0.9,
-      "lines": 413079
+      "lines": 412926
     },
     {
       "name": "JavaScript",
-      "bytes": 15578958,
+      "bytes": 15579710,
       "percentage": 0.8,
-      "lines": 389474
+      "lines": 389493
     },
     {
       "name": "Fortran",
@@ -1666,9 +1666,9 @@
     },
     {
       "name": "GLSL",
-      "bytes": 5056968,
+      "bytes": 5058797,
       "percentage": 0.3,
-      "lines": 126424
+      "lines": 126470
     },
     {
       "name": "Objective-C",
@@ -1678,15 +1678,15 @@
     },
     {
       "name": "CSS",
-      "bytes": 4118464,
+      "bytes": 4119524,
       "percentage": 0.2,
-      "lines": 102962
+      "lines": 102988
     },
     {
       "name": "CMake",
-      "bytes": 3866387,
+      "bytes": 3845627,
       "percentage": 0.2,
-      "lines": 96660
+      "lines": 96141
     },
     {
       "name": "FIRRTL",
@@ -1702,9 +1702,9 @@
     },
     {
       "name": "Shell",
-      "bytes": 1177975,
+      "bytes": 1191703,
       "percentage": 0.1,
-      "lines": 29449
+      "lines": 29793
     },
     {
       "name": "Objective-C++",
@@ -1720,9 +1720,9 @@
     },
     {
       "name": "QML",
-      "bytes": 882570,
+      "bytes": 896324,
       "percentage": 0,
-      "lines": 22064
+      "lines": 22408
     },
     {
       "name": "Cuda",
@@ -1738,9 +1738,9 @@
     },
     {
       "name": "PowerShell",
-      "bytes": 487474,
+      "bytes": 504997,
       "percentage": 0,
-      "lines": 12187
+      "lines": 12625
     },
     {
       "name": "HLSL",
@@ -2228,10 +2228,10 @@
       "topics": [],
       "createdAt": "2022-08-28T11:33:33Z",
       "updatedAt": "2026-11-12T12:34:38Z",
-      "pushedAt": "2026-11-30T16:45:07Z",
-      "commits": 3701,
+      "pushedAt": "2026-12-04T14:38:28Z",
+      "commits": 3710,
       "languages": {
-        "GLSL": 1795506,
+        "GLSL": 1797335,
         "Python": 25219,
         "Shell": 1065
       }
@@ -2422,15 +2422,15 @@
       "topics": [],
       "createdAt": "2025-01-24T02:46:26Z",
       "updatedAt": "2026-10-23T17:24:22Z",
-      "pushedAt": "2026-11-22T01:37:38Z",
-      "commits": 2782,
+      "pushedAt": "2026-12-02T14:50:03Z",
+      "commits": 2783,
       "languages": {
-        "Java": 58229620,
+        "Java": 59201158,
         "C++": 582694,
         "C": 565770,
-        "QML": 508806,
-        "Python": 442420,
-        "PowerShell": 185315,
+        "QML": 522560,
+        "Python": 466688,
+        "PowerShell": 189097,
         "Rust": 65168,
         "CMake": 38820,
         "GLSL": 22563,
@@ -2460,28 +2460,6 @@
         "JavaScript": 2560,
         "Rust": 1388,
         "HTML": 363
-      }
-    },
-    {
-      "name": "Haedus-Lite",
-      "fullName": "Haedus-Industries/Haedus-Lite",
-      "description": "A lightweight PvP toolkit for Minecraft, built to make every click count.",
-      "url": "https://github.com/Haedus-Industries/Haedus-Lite",
-      "isPrivate": true,
-      "isFork": false,
-      "stars": 0,
-      "forks": 0,
-      "language": "C++",
-      "topics": [],
-      "createdAt": "2026-11-12T18:54:51Z",
-      "updatedAt": "2026-11-13T10:29:59Z",
-      "pushedAt": "2026-11-28T17:59:57Z",
-      "commits": 6,
-      "languages": {
-        "C++": 1709435,
-        "CMake": 20760,
-        "C": 16195,
-        "PowerShell": 1213
       }
     },
     {
@@ -2813,7 +2791,7 @@
       "topics": [],
       "createdAt": "2025-11-08T12:01:28Z",
       "updatedAt": "2026-10-24T03:07:33Z",
-      "pushedAt": "2026-11-25T01:57:47Z",
+      "pushedAt": "2026-12-02T01:57:44Z",
       "commits": 1199,
       "languages": {
         "Java": 15511439,
@@ -3566,16 +3544,16 @@
       "url": "https://github.com/neilhuang007/Credne",
       "isPrivate": false,
       "isFork": true,
-      "stars": 1,
+      "stars": 2,
       "forks": 1,
       "language": "TypeScript",
       "topics": [],
       "createdAt": "2026-11-14T14:56:49Z",
-      "updatedAt": "2026-11-17T04:24:07Z",
-      "pushedAt": "2026-11-29T17:01:33Z",
-      "commits": 7989,
+      "updatedAt": "2026-12-02T15:43:23Z",
+      "pushedAt": "2026-12-02T15:39:55Z",
+      "commits": 7990,
       "languages": {
-        "TypeScript": 31084008,
+        "TypeScript": 31158176,
         "HTML": 3156391,
         "JavaScript": 512934,
         "CSS": 188832,
@@ -3873,16 +3851,16 @@
       "topics": [],
       "createdAt": "2026-08-26T03:08:53Z",
       "updatedAt": "2026-11-11T20:08:44Z",
-      "pushedAt": "2026-11-26T03:34:59Z",
-      "commits": 59,
+      "pushedAt": "2026-12-04T19:40:43Z",
+      "commits": 81,
       "languages": {
-        "Java": 1879378,
-        "JavaScript": 344977,
-        "Python": 308333,
-        "Shell": 76021,
-        "PowerShell": 49376,
-        "CSS": 41161,
-        "HTML": 16124
+        "Java": 2032357,
+        "JavaScript": 345729,
+        "Python": 319407,
+        "Shell": 89749,
+        "PowerShell": 64330,
+        "CSS": 42221,
+        "HTML": 10017
       }
     },
     {
@@ -4047,7 +4025,7 @@
       "topics": [],
       "createdAt": "2025-09-25T21:24:21Z",
       "updatedAt": "2026-11-08T04:58:50Z",
-      "pushedAt": "2026-11-30T06:13:58Z",
+      "pushedAt": "2026-12-04T12:58:12Z",
       "commits": 88,
       "languages": {}
     },
@@ -4190,8 +4168,8 @@
       "topics": [],
       "createdAt": "2025-07-08T17:52:33Z",
       "updatedAt": "2026-11-09T04:34:54Z",
-      "pushedAt": "2026-11-29T05:32:03Z",
-      "commits": 111,
+      "pushedAt": "2026-12-01T14:11:13Z",
+      "commits": 112,
       "languages": {
         "JavaScript": 190566,
         "CSS": 123941,
@@ -4663,7 +4641,7 @@
       "url": "https://github.com/yapeteam/OpenYolBi",
       "isPrivate": false,
       "isFork": false,
-      "stars": 8,
+      "stars": 9,
       "forks": 0,
       "language": "Java",
       "topics": [
@@ -4672,7 +4650,7 @@
         "minecraft"
       ],
       "createdAt": "2024-08-09T12:12:03Z",
-      "updatedAt": "2026-11-20T13:48:30Z",
+      "updatedAt": "2026-12-03T17:32:35Z",
       "pushedAt": "2025-08-03T01:24:46Z",
       "commits": 223,
       "languages": {
@@ -5051,5 +5029,5 @@
       }
     }
   ],
-  "_syncedAt": "2026-12-01T14:10:41.550Z"
+  "_syncedAt": "2026-12-05T05:56:33.615Z"
 }

@@ -174,12 +174,12 @@
       "count": 2
     }
   },
-  "_syncedAt": "2026-12-01T14:10:41.548Z",
+  "_syncedAt": "2026-12-05T05:56:33.614Z",
   "_syncStats": {
-    "totalRepos": 138,
+    "totalRepos": 137,
     "publicRepos": 75,
-    "privateRepos": 63,
-    "totalCommits": 46150,
-    "totalLines": 47428606
+    "privateRepos": 62,
+    "totalCommits": 46178,
+    "totalLines": 47416862
   }
 }
