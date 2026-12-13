@@ -10,12 +10,12 @@
     "createdAt": "2022-04-01T02:54:00Z"
   },
   "stats": {
-    "totalRepos": 137,
+    "totalRepos": 138,
     "userCommits": 2917,
     "totalCommits": 6544,
-    "githubApiCommits": 46221,
+    "githubApiCommits": 46316,
     "totalLines": 7060455,
-    "totalBytes": 1897235913,
+    "totalBytes": 1901873861,
     "clocTotalLines": 7060455,
     "clocLanguageCount": 1578
   },
@@ -1608,21 +1608,21 @@
     },
     {
       "name": "C++",
-      "bytes": 459256106,
+      "bytes": 459377283,
       "percentage": 24.2,
-      "lines": 11481403
+      "lines": 11484432
     },
     {
       "name": "Java",
-      "bytes": 410958081,
-      "percentage": 21.7,
-      "lines": 10273952
+      "bytes": 414831183,
+      "percentage": 21.8,
+      "lines": 10370780
     },
     {
       "name": "C",
-      "bytes": 246531134,
+      "bytes": 246537489,
       "percentage": 13,
-      "lines": 6163278
+      "lines": 6163437
     },
     {
       "name": "Assembly",
@@ -1632,15 +1632,15 @@
     },
     {
       "name": "TypeScript",
-      "bytes": 37254902,
+      "bytes": 37675485,
       "percentage": 2,
-      "lines": 931373
+      "lines": 941887
     },
     {
       "name": "Python",
-      "bytes": 31189783,
+      "bytes": 31236453,
       "percentage": 1.6,
-      "lines": 779745
+      "lines": 780911
     },
     {
       "name": "MLIR",
@@ -1650,15 +1650,15 @@
     },
     {
       "name": "HTML",
-      "bytes": 16510319,
+      "bytes": 16527449,
       "percentage": 0.9,
-      "lines": 412758
+      "lines": 413186
     },
     {
       "name": "JavaScript",
-      "bytes": 15542321,
+      "bytes": 15606806,
       "percentage": 0.8,
-      "lines": 388558
+      "lines": 390170
     },
     {
       "name": "Fortran",
@@ -1668,9 +1668,9 @@
     },
     {
       "name": "GLSL",
-      "bytes": 5060373,
+      "bytes": 5064456,
       "percentage": 0.3,
-      "lines": 126509
+      "lines": 126611
     },
     {
       "name": "Objective-C",
@@ -1680,15 +1680,15 @@
     },
     {
       "name": "CSS",
-      "bytes": 4106533,
+      "bytes": 4116899,
       "percentage": 0.2,
-      "lines": 102663
+      "lines": 102922
     },
     {
       "name": "CMake",
-      "bytes": 3845627,
+      "bytes": 3853846,
       "percentage": 0.2,
-      "lines": 96141
+      "lines": 96346
     },
     {
       "name": "FIRRTL",
@@ -1704,9 +1704,9 @@
     },
     {
       "name": "Shell",
-      "bytes": 1204043,
+      "bytes": 1233279,
       "percentage": 0.1,
-      "lines": 30101
+      "lines": 30832
     },
     {
       "name": "Objective-C++",
@@ -1733,16 +1733,16 @@
       "lines": 21257
     },
     {
+      "name": "PowerShell",
+      "bytes": 539995,
+      "percentage": 0,
+      "lines": 13500
+    },
+    {
       "name": "HIP",
       "bytes": 526682,
       "percentage": 0,
       "lines": 13167
-    },
-    {
-      "name": "PowerShell",
-      "bytes": 504216,
-      "percentage": 0,
-      "lines": 12605
     },
     {
       "name": "HLSL",
@@ -1890,9 +1890,9 @@
     },
     {
       "name": "Go",
-      "bytes": 46578,
+      "bytes": 47341,
       "percentage": 0,
-      "lines": 1164
+      "lines": 1184
     },
     {
       "name": "PLpgSQL",
@@ -2230,10 +2230,10 @@
       "topics": [],
       "createdAt": "2022-08-28T11:33:33Z",
       "updatedAt": "2026-11-12T12:34:38Z",
-      "pushedAt": "2026-12-08T16:29:47Z",
-      "commits": 3724,
+      "pushedAt": "2026-12-12T20:33:53Z",
+      "commits": 3732,
       "languages": {
-        "GLSL": 1798911,
+        "GLSL": 1802994,
         "Python": 25219,
         "Shell": 1065
       }
@@ -2482,6 +2482,26 @@
       "languages": {}
     },
     {
+      "name": "haedus-render-sdk",
+      "fullName": "Haedus-Industries/haedus-render-sdk",
+      "description": null,
+      "url": "https://github.com/Haedus-Industries/haedus-render-sdk",
+      "isPrivate": false,
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "topics": [],
+      "createdAt": "2026-12-11T16:31:13Z",
+      "updatedAt": "2026-12-11T17:36:25Z",
+      "pushedAt": "2026-12-11T18:35:18Z",
+      "commits": 12,
+      "languages": {
+        "Python": 14107,
+        "Shell": 11730
+      }
+    },
+    {
       "name": "Haedus-Rewrite",
       "fullName": "Haedus-Industries/Haedus-Rewrite",
       "description": "Native-hosted cross-version Haedus rewrite",
@@ -2493,16 +2513,17 @@
       "language": "Java",
       "topics": [],
       "createdAt": "2026-11-22T01:45:58Z",
-      "updatedAt": "2026-11-22T01:50:12Z",
-      "pushedAt": "2026-11-27T22:35:16Z",
-      "commits": 21,
+      "updatedAt": "2026-12-13T05:07:12Z",
+      "pushedAt": "2026-12-13T08:00:35Z",
+      "commits": 64,
       "languages": {
-        "Java": 3549191,
-        "C++": 528987,
-        "CMake": 24532,
+        "Java": 7009386,
+        "C++": 637786,
+        "CMake": 32218,
+        "Shell": 2673,
         "Assembly": 2047,
-        "PowerShell": 221,
-        "Shell": 214
+        "C": 619,
+        "PowerShell": 221
       }
     },
     {
@@ -2793,19 +2814,19 @@
       "topics": [],
       "createdAt": "2025-11-08T12:01:28Z",
       "updatedAt": "2026-10-24T03:07:33Z",
-      "pushedAt": "2026-12-02T01:57:44Z",
-      "commits": 1199,
+      "pushedAt": "2026-12-13T07:19:36Z",
+      "commits": 1210,
       "languages": {
-        "Java": 15511439,
-        "TypeScript": 2129461,
+        "Java": 15642423,
+        "TypeScript": 2153376,
         "Python": 1484155,
-        "C": 1082572,
-        "C++": 865492,
-        "JavaScript": 307220,
+        "C": 1088308,
+        "C++": 877870,
+        "JavaScript": 307352,
         "PowerShell": 214303,
-        "Shell": 178456,
+        "Shell": 187839,
         "CSS": 89527,
-        "CMake": 51132,
+        "CMake": 51665,
         "PLpgSQL": 39028,
         "LLVM": 38884,
         "C#": 33984,
@@ -3552,22 +3573,22 @@
       "topics": [],
       "createdAt": "2026-11-14T14:56:49Z",
       "updatedAt": "2026-12-02T15:43:23Z",
-      "pushedAt": "2026-12-02T15:39:55Z",
-      "commits": 7990,
+      "pushedAt": "2026-12-12T22:20:19Z",
+      "commits": 7993,
       "languages": {
-        "TypeScript": 31158176,
+        "TypeScript": 31554844,
         "HTML": 3156391,
-        "JavaScript": 512934,
+        "JavaScript": 570083,
         "CSS": 188832,
         "Swift": 141906,
-        "Python": 45957,
+        "Python": 50637,
         "C": 39141,
-        "Shell": 34508,
+        "Shell": 35641,
+        "PowerShell": 33715,
         "Nix": 6991,
         "Objective-C": 5876,
         "Dockerfile": 4475,
         "Makefile": 2545,
-        "PowerShell": 1737,
         "Batchfile": 338
       }
     },
@@ -3847,22 +3868,23 @@
       "url": "https://github.com/neilhuang007/Hill-server",
       "isPrivate": false,
       "isFork": false,
-      "stars": 0,
-      "forks": 0,
+      "stars": 1,
+      "forks": 1,
       "language": "Java",
       "topics": [],
       "createdAt": "2026-08-26T03:08:53Z",
-      "updatedAt": "2026-11-11T20:08:44Z",
-      "pushedAt": "2026-12-09T03:30:55Z",
-      "commits": 108,
+      "updatedAt": "2026-12-10T04:08:49Z",
+      "pushedAt": "2026-12-12T04:44:29Z",
+      "commits": 125,
       "languages": {
-        "Java": 2605552,
-        "Python": 351807,
-        "JavaScript": 308340,
-        "Shell": 102089,
-        "PowerShell": 63549,
-        "CSS": 29230,
-        "HTML": 3302
+        "Java": 2887475,
+        "Python": 379690,
+        "JavaScript": 315544,
+        "Shell": 106620,
+        "PowerShell": 67350,
+        "CSS": 39596,
+        "HTML": 20432,
+        "Go": 763
       }
     },
     {
@@ -4027,7 +4049,7 @@
       "topics": [],
       "createdAt": "2025-09-25T21:24:21Z",
       "updatedAt": "2026-11-08T04:58:50Z",
-      "pushedAt": "2026-12-08T09:51:32Z",
+      "pushedAt": "2026-12-12T13:42:20Z",
       "commits": 89,
       "languages": {}
     },
@@ -4170,8 +4192,8 @@
       "topics": [],
       "createdAt": "2025-07-08T17:52:33Z",
       "updatedAt": "2026-11-09T04:34:54Z",
-      "pushedAt": "2026-12-05T05:57:04Z",
-      "commits": 113,
+      "pushedAt": "2026-12-09T09:34:03Z",
+      "commits": 114,
       "languages": {
         "JavaScript": 190566,
         "CSS": 123941,
@@ -4209,7 +4231,7 @@
       "topics": [],
       "createdAt": "2026-10-25T23:01:12Z",
       "updatedAt": "2026-11-16T18:36:39Z",
-      "pushedAt": "2026-11-17T00:56:40Z",
+      "pushedAt": "2026-12-12T15:56:03Z",
       "commits": 3,
       "languages": {
         "Python": 381910,
@@ -5031,5 +5053,5 @@
       }
     }
   ],
-  "_syncedAt": "2026-12-09T09:33:31.469Z"
+  "_syncedAt": "2026-12-13T11:35:58.107Z"
 }
