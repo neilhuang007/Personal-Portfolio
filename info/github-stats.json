@@ -6,18 +6,18 @@
     "followers": 6,
     "following": 4,
     "publicRepos": 50,
-    "privateRepos": 62,
+    "privateRepos": 63,
     "createdAt": "2022-04-01T02:54:00Z"
   },
   "stats": {
-    "totalRepos": 138,
-    "userCommits": 2917,
-    "totalCommits": 6544,
-    "githubApiCommits": 46316,
-    "totalLines": 7060455,
-    "totalBytes": 1901873861,
-    "clocTotalLines": 7060455,
-    "clocLanguageCount": 1578
+    "totalRepos": 139,
+    "userCommits": 2969,
+    "totalCommits": 6609,
+    "githubApiCommits": 46385,
+    "totalLines": 6744477,
+    "totalBytes": 1903122361,
+    "clocTotalLines": 6744477,
+    "clocLanguageCount": 1576
   },
   "clocLanguages": {
     "tmp-render/chrome-profile-c3446b0bb3224a669026db9cda096037/Default/Top": 0,
@@ -115,7 +115,7 @@
     "tmp-render/chrome-profile-4598e58422ce48b7b56acff64ce2feab/Default/AutofillStrikeDatabase/LOCK": 0,
     "tmp-render/chrome-profile-a06b529f3bd44a55b543a47fd548077e/Default/shared_proto_db/metadata/CURRENT": 2,
     "tmp-render/chrome-profile-b996b7db1b6a461682410c946862f5c2/Default/Preferences": 2,
-    "Python": 474402,
+    "Python": 486228,
     "tmp-render/chrome-profile-1f4a448ea0fd4e869bf4364f83126a8d/Default/parcel_tracking_db/LOCK": 0,
     "tmp-render/chrome-profile-a7b596b6eaac48beaadc996d3aabe48e/Default/Shared": 0,
     "tmp-render/chrome-profile-516250fae7274066945b2edb6cc374a4/Default/Local": 6,
@@ -127,7 +127,7 @@
     "tmp-render/chrome-profile-c3446b0bb3224a669026db9cda096037/Default/Affiliation": 0,
     "tmp-render/chrome-profile-32df150900814739b6bd40a0dd2d3c36/Default/discounts_db/LOG": 0,
     "tmp-render/chrome-profile-3290a3f876bc4b6b91f0d1a1a0f6bbb1/Default/Secure": 2,
-    "vsh": 875,
+    "vsh": 640,
     "tmp-render/chrome-profile-f07652f0639a4a94ac64d260a4c5ae42/Default/Secure": 2,
     "tmp-render/chrome-profile-4598e58422ce48b7b56acff64ce2feab/Default/PreferredApps": 2,
     "tmp-render/chrome-profile-f07652f0639a4a94ac64d260a4c5ae42/Default/Top": 0,
@@ -142,7 +142,7 @@
     "tmp-render/chrome-profile-7984088a000a417db0be9c7c426ac064/Default/discounts_db/LOCK": 0,
     "tmp-render/chrome-profile-28be644d1a934d8db1a0b1129f714b18/Default/Extension": 18,
     "tmp-render/chrome-profile-522c51cb812e48adb0495e544466a34b/Default/Service": 6,
-    "kts": 342,
+    "kts": 464,
     "tmp-render/chrome-profile-93e47d660f644158849870278b9bd82e/Crashpad/metadata": 0,
     "tmp-render/chrome-profile-7043b166330447de90a75abd3efc0065/Default/Local": 6,
     "tmp-render/chrome-profile-28be644d1a934d8db1a0b1129f714b18/Default/shared_proto_db/LOG": 4,
@@ -164,7 +164,7 @@
     "disabled": 1318,
     "tmp-render/chrome-profile-7984088a000a417db0be9c7c426ac064/Default/parcel_tracking_db/LOG": 0,
     "tmp-render/chrome-profile-6e1672428e3a4f02af05d148a4ab8160/Variations": 2,
-    "env": 46,
+    "env": 54,
     "tmp-render/chrome-profile/Default/ClientCertificates/LOCK": 0,
     "tmp-render/chrome-profile-6e1672428e3a4f02af05d148a4ab8160/Default/BudgetDatabase/LOCK": 0,
     "tmp-render/chrome-profile-4598e58422ce48b7b56acff64ce2feab/Last": 2,
@@ -223,7 +223,7 @@
     "tmp-render/chrome-profile-60f0223416bd4e68aa734f01c26f81fc/Default/shared_proto_db/metadata/LOG": 4,
     "tmp-render/chrome-profile-28be644d1a934d8db1a0b1129f714b18/Last": 2,
     "tmp-render/chrome-profile-7043b166330447de90a75abd3efc0065/Default/optimization_guide_hint_cache_store/LOG": 0,
-    "TypeScript": 175936,
+    "TypeScript": 176329,
     "2/src/map": 18,
     "tmp-render/chrome-profile-7043b166330447de90a75abd3efc0065/Default/PreferredApps": 2,
     "tmp-render/chrome-profile-32df150900814739b6bd40a0dd2d3c36/Default/Local": 6,
@@ -258,9 +258,9 @@
     "tmp-render/chrome-profile-a7b596b6eaac48beaadc996d3aabe48e/Default/ServerCertificate-journal": 0,
     "tmp-render/chrome-profile-7043b166330447de90a75abd3efc0065/Default/shared_proto_db/metadata/CURRENT": 2,
     "tmp-render/chrome-profile-522c51cb812e48adb0495e544466a34b/Default/Network/TransportSecurity": 2,
-    "cmake": 604,
+    "cmake": 607,
     "tmp-render/chrome-profile-3fc14c024ee848b781186065a8c27623/Default/shared_proto_db/metadata/LOCK": 0,
-    "conf": 942,
+    "conf": 1024,
     "tmp-render/chrome-profile-522c51cb812e48adb0495e544466a34b/Default/Account": 0,
     "tmp-render/chrome-profile-4598e58422ce48b7b56acff64ce2feab/Variations": 2,
     "tmp-render/chrome-profile-c3446b0bb3224a669026db9cda096037/Last": 2,
@@ -314,7 +314,7 @@
     "tmp-render/chrome-profile-93e47d660f644158849870278b9bd82e/Default/chrome_cart_db/LOCK": 0,
     "tmp-render/chrome-profile-3fc14c024ee848b781186065a8c27623/Default/Sync": 6,
     "tmp-render/chrome-profile-32df150900814739b6bd40a0dd2d3c36/Default/Extension": 18,
-    "glsl": 957,
+    "glsl": 319,
     "tmp-render/chrome-profile-1f4a448ea0fd4e869bf4364f83126a8d/Default/Preferences": 2,
     "db": 0,
     "eslintrc": 29,
@@ -329,7 +329,6 @@
     "tmp-render/chrome-profile-1bcdfbdc0ee644f69c3d14735b9f6220/Default/Network/Trust": 0,
     "tmp-render/chrome-profile-8fe1e67837324cdd9e074e9595a9b7e5/Default/Secure": 2,
     "tmp-render/chrome-profile-1f4a448ea0fd4e869bf4364f83126a8d/Default/commerce_subscription_db/LOG": 0,
-    "DS_Store": 0,
     "tmp-render/chrome-profile-7043b166330447de90a75abd3efc0065/Default/Network/Cookies-journal": 0,
     "tmp-render/chrome-profile-32df150900814739b6bd40a0dd2d3c36/Default/Affiliation": 0,
     "tmp-render/chrome-profile-7043b166330447de90a75abd3efc0065/Default/Site": 6,
@@ -372,7 +371,7 @@
     "tmp-render/chrome-profile-1f4a448ea0fd4e869bf4364f83126a8d/Default/chrome_cart_db/LOG": 0,
     "tmp-render/chrome-profile-8fe1e67837324cdd9e074e9595a9b7e5/Default/parcel_tracking_db/LOG": 0,
     "tmp-render/chrome-profile-1bcdfbdc0ee644f69c3d14735b9f6220/Default/BookmarkMergedSurfaceOrdering": 4,
-    "JavaScript": 311675,
+    "JavaScript": 314383,
     "tmp-render/chrome-profile-a7b596b6eaac48beaadc996d3aabe48e/Default/discount_infos_db/LOCK": 0,
     "tmp-render/chrome-profile-3fc14c024ee848b781186065a8c27623/Default/Favicons-journal": 0,
     "def": 534,
@@ -391,7 +390,7 @@
     "tmp-render/chrome-profile-522c51cb812e48adb0495e544466a34b/Default/shared_proto_db/metadata/LOG": 4,
     "tmp-render/chrome-profile-93e47d660f644158849870278b9bd82e/Default/Affiliation": 0,
     "tmp-render/chrome-profile-3fc14c024ee848b781186065a8c27623/Default/shared_proto_db/metadata/CURRENT": 2,
-    "Java": 4592046,
+    "Java": 4249566,
     "tmp-render/chrome-profile-a7b596b6eaac48beaadc996d3aabe48e/Default/shared_proto_db/LOCK": 0,
     "tmp-render/chrome-profile-516250fae7274066945b2edb6cc374a4/Default/PersistentOriginTrials/LOG": 0,
     "tmp-render/chrome-profile-f07652f0639a4a94ac64d260a4c5ae42/Default/Local": 6,
@@ -475,14 +474,13 @@
     "tmp-render/chrome-profile-93e47d660f644158849870278b9bd82e/Default/Favicons-journal": 0,
     "tmp-render/chrome-profile-7043b166330447de90a75abd3efc0065/Default/PersistentOriginTrials/LOCK": 0,
     "tmp-render/chrome-profile-32df150900814739b6bd40a0dd2d3c36/Default/shared_proto_db/LOG": 4,
-    "sfk": 0,
     "tmp-render/chrome-profile-7043b166330447de90a75abd3efc0065/Default/Favicons-journal": 0,
     "tmp-render/chrome-profile-1f4a448ea0fd4e869bf4364f83126a8d/Default/Affiliation": 0,
     "geojson": 9936,
     "tmp-render/chrome-profile-93e47d660f644158849870278b9bd82e/Default/Segmentation": 0,
     "tmp-render/chrome-profile-7984088a000a417db0be9c7c426ac064/Default/shared_proto_db/metadata/LOG": 4,
     "tmp-render/chrome-profile/Default/Network/NetworkDataMigrated": 0,
-    "C/C++ Header": 128148,
+    "C/C++ Header": 128195,
     "tmp-render/chrome-profile-f07652f0639a4a94ac64d260a4c5ae42/Default/BrowsingTopicsState": 24,
     "tmp-render/chrome-profile-4598e58422ce48b7b56acff64ce2feab/Default/chrome_cart_db/LOCK": 0,
     "tmp-render/chrome-profile-c3446b0bb3224a669026db9cda096037/Breadcrumbs": 26,
@@ -538,7 +536,7 @@
     "tmp-render/chrome-profile-6e1672428e3a4f02af05d148a4ab8160/Default/AutofillStrikeDatabase/LOCK": 0,
     "tmp-render/chrome-profile-b996b7db1b6a461682410c946862f5c2/Default/shared_proto_db/LOG": 4,
     "tmp-render/chrome-profile-3290a3f876bc4b6b91f0d1a1a0f6bbb1/Default/LOG": 0,
-    "C": 17307,
+    "C": 17487,
     "tmp-render/chrome-profile-a06b529f3bd44a55b543a47fd548077e/Default/discounts_db/LOG": 0,
     "tmp-render/chrome-profile-8fe1e67837324cdd9e074e9595a9b7e5/Default/LOG": 0,
     "tmp-render/chrome-profile-7984088a000a417db0be9c7c426ac064/Default/parcel_tracking_db/LOCK": 0,
@@ -655,11 +653,11 @@
     "tmp-render/chrome-profile-32df150900814739b6bd40a0dd2d3c36/Default/PersistentOriginTrials/LOG": 0,
     "tmp-render/chrome-profile-a7b596b6eaac48beaadc996d3aabe48e/Default/Network/Reporting": 0,
     "tmp-render/chrome-profile-522c51cb812e48adb0495e544466a34b/Default/Network/Reporting": 0,
-    "gitignore": 4276,
+    "gitignore": 4265,
     "tmp-render/chrome-profile-a7b596b6eaac48beaadc996d3aabe48e/Default/LOCK": 0,
     "tmp-render/chrome-profile-be1d796f91174442be03dee9799bcce3/Default/shared_proto_db/metadata/LOCK": 0,
     "tmp-render/chrome-profile-32df150900814739b6bd40a0dd2d3c36/Default/shared_proto_db/LOCK": 0,
-    "csv": 714110,
+    "csv": 726376,
     "tmp-render/chrome-profile/Default/Secure": 2,
     "tmp-render/chrome-profile-93e47d660f644158849870278b9bd82e/Default/Web": 0,
     "tmp-render/chrome-profile-60f0223416bd4e68aa734f01c26f81fc/Default/PersistentOriginTrials/LOCK": 0,
@@ -741,7 +739,7 @@
     "tmp-render/chrome-profile-3290a3f876bc4b6b91f0d1a1a0f6bbb1/Default/BudgetDatabase/LOCK": 0,
     "tmp-render/chrome-profile-7984088a000a417db0be9c7c426ac064/Default/PersistentOriginTrials/LOCK": 0,
     "tmp-render/chrome-profile-522c51cb812e48adb0495e544466a34b/Default/AutofillStrikeDatabase/LOCK": 0,
-    "Go": 8,
+    "Go": 70,
     "tmp-render/chrome-profile-6e1672428e3a4f02af05d148a4ab8160/Default/Shortcuts-journal": 0,
     "tmp-render/chrome-profile-60f0223416bd4e68aa734f01c26f81fc/Default/shared_proto_db/metadata/LOCK": 0,
     "tmp-render/chrome-profile-4598e58422ce48b7b56acff64ce2feab/Default/BookmarkMergedSurfaceOrdering": 4,
@@ -891,7 +889,7 @@
     "map": 189,
     "tmp-render/chrome-profile-60f0223416bd4e68aa734f01c26f81fc/Default/parcel_tracking_db/LOG": 0,
     "tmp-render/chrome-profile-1b75955ad0804183a99f2edba619aae7/Default/Network/TransportSecurity": 2,
-    "C++": 5078,
+    "C++": 5230,
     "tmp-render/chrome-profile-522c51cb812e48adb0495e544466a34b/Default/Shared": 0,
     "tmp-render/chrome-profile-f07652f0639a4a94ac64d260a4c5ae42/Default/Affiliation": 0,
     "tmp-render/chrome-profile-c3446b0bb3224a669026db9cda096037/Default/Network/Trust": 0,
@@ -957,7 +955,7 @@
     "tmp-render/chrome-profile-7984088a000a417db0be9c7c426ac064/Default/Segmentation": 0,
     "tmp-render/chrome-profile-1f4a448ea0fd4e869bf4364f83126a8d/Default/Network/Reporting": 0,
     "ddi": 28,
-    "service": 751,
+    "service": 787,
     "tmp-render/chrome-profile/Default/LOG": 0,
     "tmp-render/chrome-profile-be1d796f91174442be03dee9799bcce3/Default/ServerCertificate-journal": 0,
     "check_cache": 2,
@@ -1027,7 +1025,7 @@
     "tmp-render/chrome-profile-522c51cb812e48adb0495e544466a34b/Default/shared_proto_db/LOCK": 0,
     "tmp-render/chrome-profile-1b75955ad0804183a99f2edba619aae7/Default/Service": 6,
     "tmp-render/chrome-profile-b996b7db1b6a461682410c946862f5c2/Default/Site": 6,
-    "inc": 154,
+    "inc": 269,
     "tmp-render/chrome-profile-6e1672428e3a4f02af05d148a4ab8160/Default/shared_proto_db/metadata/CURRENT": 2,
     "tmp-render/chrome-profile-3fc14c024ee848b781186065a8c27623/Default/Safe": 0,
     "tmp-render/chrome-profile-1bcdfbdc0ee644f69c3d14735b9f6220/Crashpad/metadata": 0,
@@ -1204,11 +1202,11 @@
     "tmp-render/chrome-profile-7984088a000a417db0be9c7c426ac064/Last": 2,
     "tmp-render/chrome-profile-522c51cb812e48adb0495e544466a34b/Default/Network/Trust": 0,
     "tmp-render/chrome-profile-1f4a448ea0fd4e869bf4364f83126a8d/Default/Service": 6,
-    "INI": 1243,
+    "INI": 1160,
     "tmp-render/chrome-profile-1f4a448ea0fd4e869bf4364f83126a8d/Default/discount_infos_db/LOG": 0,
     "old": 8,
     "tmp-render/chrome-profile-93e47d660f644158849870278b9bd82e/Default/History-journal": 0,
-    "iml": 800,
+    "iml": 703,
     "tmp-render/chrome-profile-516250fae7274066945b2edb6cc374a4/Default/shared_proto_db/LOCK": 0,
     "tmp-render/chrome-profile-516250fae7274066945b2edb6cc374a4/Default/shared_proto_db/CURRENT": 2,
     "tmp-render/chrome-profile-4598e58422ce48b7b56acff64ce2feab/Default/Top": 0,
@@ -1222,7 +1220,7 @@
     "mpd": 80,
     "tmp-render/chrome-profile-3290a3f876bc4b6b91f0d1a1a0f6bbb1/Default/Safe": 0,
     "tmp-render/chrome-profile-1bcdfbdc0ee644f69c3d14735b9f6220/Default/Segmentation": 0,
-    "frag": 1715,
+    "frag": 1365,
     "tmp-render/chrome-profile-93e47d660f644158849870278b9bd82e/Default/optimization_guide_hint_cache_store/LOG": 0,
     "tmp-render/chrome-profile-1b75955ad0804183a99f2edba619aae7/Default/shared_proto_db/CURRENT": 2,
     "tmp-render/chrome-profile-f07652f0639a4a94ac64d260a4c5ae42/Default/Preferences": 2,
@@ -1303,7 +1301,7 @@
     "tmp-render/chrome-profile-3290a3f876bc4b6b91f0d1a1a0f6bbb1/Default/ServerCertificate-journal": 0,
     "tmp-render/chrome-profile-f07652f0639a4a94ac64d260a4c5ae42/Default/PersistentOriginTrials/LOCK": 0,
     "tmp-render/chrome-profile-1bcdfbdc0ee644f69c3d14735b9f6220/Default/shared_proto_db/LOCK": 0,
-    "png": 15,
+    "png": 9,
     "tmp-render/chrome-profile-be1d796f91174442be03dee9799bcce3/Default/Shared": 0,
     "readme": 16,
     "tmp-render/chrome-profile/Default/Network/Network": 2,
@@ -1370,7 +1368,7 @@
     "tmp-render/chrome-profile-7043b166330447de90a75abd3efc0065/Default/Preferences": 2,
     "tmp-render/chrome-profile-6e1672428e3a4f02af05d148a4ab8160/Default/BrowsingTopicsSiteData-journal": 0,
     "tmp-render/chrome-profile-28be644d1a934d8db1a0b1129f714b18/Default/Local": 6,
-    "ps1": 17738,
+    "ps1": 17918,
     "tmp-render/chrome-profile-c3446b0bb3224a669026db9cda096037/Default/commerce_subscription_db/LOG": 0,
     "tmp-render/chrome-profile-a06b529f3bd44a55b543a47fd548077e/Default/Service": 6,
     "tmp-render/chrome-profile-1b75955ad0804183a99f2edba619aae7/Default/parcel_tracking_db/LOCK": 0,
@@ -1483,7 +1481,7 @@
     "tmp-render/chrome-profile-522c51cb812e48adb0495e544466a34b/Default/AutofillAiModelCache/LOCK": 0,
     "jar": 0,
     "tmp-render/chrome-profile-6e1672428e3a4f02af05d148a4ab8160/Default/commerce_subscription_db/LOCK": 0,
-    "Bourne Shell": 16737,
+    "Bourne Shell": 17769,
     "db-journal": 0,
     "tmp-render/chrome-profile-3fc14c024ee848b781186065a8c27623/Default/BudgetDatabase/LOCK": 0,
     "tmp-render/chrome-profile-f07652f0639a4a94ac64d260a4c5ae42/Default/Favicons-journal": 0,
@@ -1571,7 +1569,7 @@
     "tmp-render/chrome-profile-4598e58422ce48b7b56acff64ce2feab/Default/ServerCertificate-journal": 0,
     "webmanifest": 0,
     "tmp-render/chrome-profile-7984088a000a417db0be9c7c426ac064/Default/shared_proto_db/LOG": 4,
-    "fsh": 5145,
+    "fsh": 3855,
     "9/src/main/java/{com/github/haedus_industries/calculation/impl": 2,
     "tmp-render/chrome-profile-93e47d660f644158849870278b9bd82e/Default/Preferences": 2,
     "tmp-render/chrome-profile-1f4a448ea0fd4e869bf4364f83126a8d/Default/shared_proto_db/metadata/CURRENT": 2,
@@ -1608,21 +1606,21 @@
     },
     {
       "name": "C++",
-      "bytes": 459377283,
+      "bytes": 459738580,
       "percentage": 24.2,
-      "lines": 11484432
+      "lines": 11493465
     },
     {
       "name": "Java",
-      "bytes": 414831183,
+      "bytes": 415102113,
       "percentage": 21.8,
-      "lines": 10370780
+      "lines": 10377553
     },
     {
       "name": "C",
-      "bytes": 246537489,
+      "bytes": 246537883,
       "percentage": 13,
-      "lines": 6163437
+      "lines": 6163447
     },
     {
       "name": "Assembly",
@@ -1632,15 +1630,15 @@
     },
     {
       "name": "TypeScript",
-      "bytes": 37675485,
+      "bytes": 37976126,
       "percentage": 2,
-      "lines": 941887
+      "lines": 949403
     },
     {
       "name": "Python",
-      "bytes": 31236453,
-      "percentage": 1.6,
-      "lines": 780911
+      "bytes": 31418549,
+      "percentage": 1.7,
+      "lines": 785464
     },
     {
       "name": "MLIR",
@@ -1650,9 +1648,9 @@
     },
     {
       "name": "HTML",
-      "bytes": 16527449,
+      "bytes": 16561293,
       "percentage": 0.9,
-      "lines": 413186
+      "lines": 414032
     },
     {
       "name": "JavaScript",
@@ -1668,9 +1666,9 @@
     },
     {
       "name": "GLSL",
-      "bytes": 5064456,
+      "bytes": 5127491,
       "percentage": 0.3,
-      "lines": 126611
+      "lines": 128187
     },
     {
       "name": "Objective-C",
@@ -1680,15 +1678,15 @@
     },
     {
       "name": "CSS",
-      "bytes": 4116899,
+      "bytes": 4133489,
       "percentage": 0.2,
-      "lines": 102922
+      "lines": 103337
     },
     {
       "name": "CMake",
-      "bytes": 3853846,
+      "bytes": 3859049,
       "percentage": 0.2,
-      "lines": 96346
+      "lines": 96476
     },
     {
       "name": "FIRRTL",
@@ -1704,9 +1702,9 @@
     },
     {
       "name": "Shell",
-      "bytes": 1233279,
+      "bytes": 1252176,
       "percentage": 0.1,
-      "lines": 30832
+      "lines": 31304
     },
     {
       "name": "Objective-C++",
@@ -1853,12 +1851,6 @@
       "lines": 1823
     },
     {
-      "name": "TeX",
-      "bytes": 65553,
-      "percentage": 0,
-      "lines": 1639
-    },
-    {
       "name": "C#",
       "bytes": 61893,
       "percentage": 0,
@@ -1869,6 +1861,12 @@
       "bytes": 61782,
       "percentage": 0,
       "lines": 1545
+    },
+    {
+      "name": "TeX",
+      "bytes": 61126,
+      "percentage": 0,
+      "lines": 1528
     },
     {
       "name": "Roff",
@@ -2230,12 +2228,12 @@
       "topics": [],
       "createdAt": "2022-08-28T11:33:33Z",
       "updatedAt": "2026-11-12T12:34:38Z",
-      "pushedAt": "2026-12-12T20:33:53Z",
-      "commits": 3732,
+      "pushedAt": "2026-12-17T02:01:10Z",
+      "commits": 3752,
       "languages": {
-        "GLSL": 1802994,
+        "GLSL": 1858400,
         "Python": 25219,
-        "Shell": 1065
+        "Shell": 3146
       }
     },
     {
@@ -2443,6 +2441,30 @@
       }
     },
     {
+      "name": "haedus-backend",
+      "fullName": "Haedus-Industries/haedus-backend",
+      "description": null,
+      "url": "https://github.com/Haedus-Industries/haedus-backend",
+      "isPrivate": true,
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "topics": [],
+      "createdAt": "2026-12-14T15:01:13Z",
+      "updatedAt": "2026-12-14T15:01:25Z",
+      "pushedAt": "2026-12-15T04:00:43Z",
+      "commits": 6,
+      "languages": {
+        "TypeScript": 300641,
+        "Java": 190529,
+        "CSS": 16590,
+        "Shell": 15006,
+        "GLSL": 7629,
+        "HTML": 2530
+      }
+    },
+    {
       "name": "Haedus-InjectionUI",
       "fullName": "Haedus-Industries/Haedus-InjectionUI",
       "description": "idk",
@@ -2462,6 +2484,31 @@
         "JavaScript": 2560,
         "Rust": 1388,
         "HTML": 363
+      }
+    },
+    {
+      "name": "haedus-lite",
+      "fullName": "Haedus-Industries/haedus-lite",
+      "description": "Native-hosted cross-version Haedus rewrite",
+      "url": "https://github.com/Haedus-Industries/haedus-lite",
+      "isPrivate": true,
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "language": "Java",
+      "topics": [],
+      "createdAt": "2026-11-22T01:45:58Z",
+      "updatedAt": "2026-12-14T14:30:43Z",
+      "pushedAt": "2026-12-17T04:19:04Z",
+      "commits": 93,
+      "languages": {
+        "Java": 7041919,
+        "C++": 999083,
+        "CMake": 37421,
+        "Shell": 4483,
+        "Assembly": 2047,
+        "C": 1013,
+        "PowerShell": 221
       }
     },
     {
@@ -2499,31 +2546,6 @@
       "languages": {
         "Python": 14107,
         "Shell": 11730
-      }
-    },
-    {
-      "name": "Haedus-Rewrite",
-      "fullName": "Haedus-Industries/Haedus-Rewrite",
-      "description": "Native-hosted cross-version Haedus rewrite",
-      "url": "https://github.com/Haedus-Industries/Haedus-Rewrite",
-      "isPrivate": true,
-      "isFork": false,
-      "stars": 0,
-      "forks": 0,
-      "language": "Java",
-      "topics": [],
-      "createdAt": "2026-11-22T01:45:58Z",
-      "updatedAt": "2026-12-13T05:07:12Z",
-      "pushedAt": "2026-12-13T08:00:35Z",
-      "commits": 64,
-      "languages": {
-        "Java": 7009386,
-        "C++": 637786,
-        "CMake": 32218,
-        "Shell": 2673,
-        "Assembly": 2047,
-        "C": 619,
-        "PowerShell": 221
       }
     },
     {
@@ -2713,7 +2735,7 @@
       "topics": [],
       "createdAt": "2025-07-07T15:55:58Z",
       "updatedAt": "2026-05-01T11:31:38Z",
-      "pushedAt": "2026-05-01T11:31:34Z",
+      "pushedAt": "2026-12-14T15:01:53Z",
       "commits": 19,
       "languages": {
         "Java": 32972
@@ -2814,10 +2836,10 @@
       "topics": [],
       "createdAt": "2025-11-08T12:01:28Z",
       "updatedAt": "2026-10-24T03:07:33Z",
-      "pushedAt": "2026-12-13T07:19:36Z",
-      "commits": 1210,
+      "pushedAt": "2026-12-16T01:57:12Z",
+      "commits": 1215,
       "languages": {
-        "Java": 15642423,
+        "Java": 15690291,
         "TypeScript": 2153376,
         "Python": 1484155,
         "C": 1088308,
@@ -4049,8 +4071,8 @@
       "topics": [],
       "createdAt": "2025-09-25T21:24:21Z",
       "updatedAt": "2026-11-08T04:58:50Z",
-      "pushedAt": "2026-12-12T13:42:20Z",
-      "commits": 89,
+      "pushedAt": "2026-12-16T11:00:07Z",
+      "commits": 90,
       "languages": {}
     },
     {
@@ -4192,8 +4214,8 @@
       "topics": [],
       "createdAt": "2025-07-08T17:52:33Z",
       "updatedAt": "2026-11-09T04:34:54Z",
-      "pushedAt": "2026-12-09T09:34:03Z",
-      "commits": 114,
+      "pushedAt": "2026-12-13T11:36:28Z",
+      "commits": 115,
       "languages": {
         "JavaScript": 190566,
         "CSS": 123941,
@@ -4231,12 +4253,11 @@
       "topics": [],
       "createdAt": "2026-10-25T23:01:12Z",
       "updatedAt": "2026-11-16T18:36:39Z",
-      "pushedAt": "2026-12-12T15:56:03Z",
-      "commits": 3,
+      "pushedAt": "2026-12-14T19:11:10Z",
+      "commits": 10,
       "languages": {
-        "Python": 381910,
-        "HTML": 54440,
-        "TeX": 4427,
+        "Python": 564006,
+        "HTML": 85754,
         "CSS": 3915,
         "JavaScript": 1639
       }
@@ -5053,5 +5074,5 @@
       }
     }
   ],
-  "_syncedAt": "2026-12-13T11:35:58.107Z"
+  "_syncedAt": "2026-12-17T04:36:31.953Z"
 }
