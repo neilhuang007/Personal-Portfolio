@@ -6,18 +6,18 @@
     "followers": 6,
     "following": 4,
     "publicRepos": 50,
-    "privateRepos": 63,
+    "privateRepos": 64,
     "createdAt": "2022-04-01T02:54:00Z"
   },
   "stats": {
-    "totalRepos": 139,
-    "userCommits": 2969,
-    "totalCommits": 6609,
-    "githubApiCommits": 46385,
-    "totalLines": 6744477,
-    "totalBytes": 1903122361,
-    "clocTotalLines": 6744477,
-    "clocLanguageCount": 1576
+    "totalRepos": 140,
+    "userCommits": 2943,
+    "totalCommits": 6646,
+    "githubApiCommits": 46456,
+    "totalLines": 6387269,
+    "totalBytes": 1903457664,
+    "clocTotalLines": 6387269,
+    "clocLanguageCount": 1572
   },
   "clocLanguages": {
     "tmp-render/chrome-profile-c3446b0bb3224a669026db9cda096037/Default/Top": 0,
@@ -115,7 +115,7 @@
     "tmp-render/chrome-profile-4598e58422ce48b7b56acff64ce2feab/Default/AutofillStrikeDatabase/LOCK": 0,
     "tmp-render/chrome-profile-a06b529f3bd44a55b543a47fd548077e/Default/shared_proto_db/metadata/CURRENT": 2,
     "tmp-render/chrome-profile-b996b7db1b6a461682410c946862f5c2/Default/Preferences": 2,
-    "Python": 486228,
+    "Python": 486704,
     "tmp-render/chrome-profile-1f4a448ea0fd4e869bf4364f83126a8d/Default/parcel_tracking_db/LOCK": 0,
     "tmp-render/chrome-profile-a7b596b6eaac48beaadc996d3aabe48e/Default/Shared": 0,
     "tmp-render/chrome-profile-516250fae7274066945b2edb6cc374a4/Default/Local": 6,
@@ -127,7 +127,7 @@
     "tmp-render/chrome-profile-c3446b0bb3224a669026db9cda096037/Default/Affiliation": 0,
     "tmp-render/chrome-profile-32df150900814739b6bd40a0dd2d3c36/Default/discounts_db/LOG": 0,
     "tmp-render/chrome-profile-3290a3f876bc4b6b91f0d1a1a0f6bbb1/Default/Secure": 2,
-    "vsh": 640,
+    "vsh": 411,
     "tmp-render/chrome-profile-f07652f0639a4a94ac64d260a4c5ae42/Default/Secure": 2,
     "tmp-render/chrome-profile-4598e58422ce48b7b56acff64ce2feab/Default/PreferredApps": 2,
     "tmp-render/chrome-profile-f07652f0639a4a94ac64d260a4c5ae42/Default/Top": 0,
@@ -298,7 +298,6 @@
     "tmp-render/chrome-profile-1f4a448ea0fd4e869bf4364f83126a8d/Default/Secure": 2,
     "tmp-render/chrome-profile/Default/BudgetDatabase/LOG": 0,
     "tmp-render/chrome-profile-be1d796f91174442be03dee9799bcce3/Default/parcel_tracking_db/LOCK": 0,
-    "ttf": 0,
     "tmp-render/chrome-profile-8fe1e67837324cdd9e074e9595a9b7e5/Default/History-journal": 0,
     "tmp-render/chrome-profile-522c51cb812e48adb0495e544466a34b/Default/BudgetDatabase/LOCK": 0,
     "tmp-render/chrome-profile-28be644d1a934d8db1a0b1129f714b18/Default/discounts_db/LOG": 0,
@@ -314,7 +313,7 @@
     "tmp-render/chrome-profile-93e47d660f644158849870278b9bd82e/Default/chrome_cart_db/LOCK": 0,
     "tmp-render/chrome-profile-3fc14c024ee848b781186065a8c27623/Default/Sync": 6,
     "tmp-render/chrome-profile-32df150900814739b6bd40a0dd2d3c36/Default/Extension": 18,
-    "glsl": 319,
+    "glsl": 0,
     "tmp-render/chrome-profile-1f4a448ea0fd4e869bf4364f83126a8d/Default/Preferences": 2,
     "db": 0,
     "eslintrc": 29,
@@ -390,7 +389,7 @@
     "tmp-render/chrome-profile-522c51cb812e48adb0495e544466a34b/Default/shared_proto_db/metadata/LOG": 4,
     "tmp-render/chrome-profile-93e47d660f644158849870278b9bd82e/Default/Affiliation": 0,
     "tmp-render/chrome-profile-3fc14c024ee848b781186065a8c27623/Default/shared_proto_db/metadata/CURRENT": 2,
-    "Java": 4249566,
+    "Java": 3891150,
     "tmp-render/chrome-profile-a7b596b6eaac48beaadc996d3aabe48e/Default/shared_proto_db/LOCK": 0,
     "tmp-render/chrome-profile-516250fae7274066945b2edb6cc374a4/Default/PersistentOriginTrials/LOG": 0,
     "tmp-render/chrome-profile-f07652f0639a4a94ac64d260a4c5ae42/Default/Local": 6,
@@ -653,11 +652,11 @@
     "tmp-render/chrome-profile-32df150900814739b6bd40a0dd2d3c36/Default/PersistentOriginTrials/LOG": 0,
     "tmp-render/chrome-profile-a7b596b6eaac48beaadc996d3aabe48e/Default/Network/Reporting": 0,
     "tmp-render/chrome-profile-522c51cb812e48adb0495e544466a34b/Default/Network/Reporting": 0,
-    "gitignore": 4265,
+    "gitignore": 4263,
     "tmp-render/chrome-profile-a7b596b6eaac48beaadc996d3aabe48e/Default/LOCK": 0,
     "tmp-render/chrome-profile-be1d796f91174442be03dee9799bcce3/Default/shared_proto_db/metadata/LOCK": 0,
     "tmp-render/chrome-profile-32df150900814739b6bd40a0dd2d3c36/Default/shared_proto_db/LOCK": 0,
-    "csv": 726376,
+    "csv": 729450,
     "tmp-render/chrome-profile/Default/Secure": 2,
     "tmp-render/chrome-profile-93e47d660f644158849870278b9bd82e/Default/Web": 0,
     "tmp-render/chrome-profile-60f0223416bd4e68aa734f01c26f81fc/Default/PersistentOriginTrials/LOCK": 0,
@@ -691,7 +690,6 @@
     "tmp-render/chrome-profile-b996b7db1b6a461682410c946862f5c2/Default/Top": 0,
     "tmp-render/chrome-profile-b996b7db1b6a461682410c946862f5c2/Default/Network/Cookies-journal": 0,
     "tmp-render/chrome-profile-28be644d1a934d8db1a0b1129f714b18/Variations": 2,
-    "otf": 0,
     "tmp-render/chrome-profile-28be644d1a934d8db1a0b1129f714b18/Default/Network/Network": 2,
     "tmp-render/chrome-profile-c3446b0bb3224a669026db9cda096037/Variations": 2,
     "tmp-render/chrome-profile-6e1672428e3a4f02af05d148a4ab8160/Default/LOCK": 0,
@@ -984,7 +982,6 @@
     "tmp-render/chrome-profile-be1d796f91174442be03dee9799bcce3/Local": 2,
     "tmp-render/chrome-profile-7043b166330447de90a75abd3efc0065/Default/Shortcuts-journal": 0,
     "tmp-render/chrome-profile-1f4a448ea0fd4e869bf4364f83126a8d/Default/GCM": 6,
-    "bin": 0,
     "tmp-render/chrome-profile/Default/Site": 12,
     "tmp-render/chrome-profile-3fc14c024ee848b781186065a8c27623/Default/Preferences": 2,
     "tmp-render/chrome-profile-3290a3f876bc4b6b91f0d1a1a0f6bbb1/Default/PersistentOriginTrials/LOG": 0,
@@ -1202,11 +1199,11 @@
     "tmp-render/chrome-profile-7984088a000a417db0be9c7c426ac064/Last": 2,
     "tmp-render/chrome-profile-522c51cb812e48adb0495e544466a34b/Default/Network/Trust": 0,
     "tmp-render/chrome-profile-1f4a448ea0fd4e869bf4364f83126a8d/Default/Service": 6,
-    "INI": 1160,
+    "INI": 1120,
     "tmp-render/chrome-profile-1f4a448ea0fd4e869bf4364f83126a8d/Default/discount_infos_db/LOG": 0,
     "old": 8,
     "tmp-render/chrome-profile-93e47d660f644158849870278b9bd82e/Default/History-journal": 0,
-    "iml": 703,
+    "iml": 677,
     "tmp-render/chrome-profile-516250fae7274066945b2edb6cc374a4/Default/shared_proto_db/LOCK": 0,
     "tmp-render/chrome-profile-516250fae7274066945b2edb6cc374a4/Default/shared_proto_db/CURRENT": 2,
     "tmp-render/chrome-profile-4598e58422ce48b7b56acff64ce2feab/Default/Top": 0,
@@ -1220,7 +1217,7 @@
     "mpd": 80,
     "tmp-render/chrome-profile-3290a3f876bc4b6b91f0d1a1a0f6bbb1/Default/Safe": 0,
     "tmp-render/chrome-profile-1bcdfbdc0ee644f69c3d14735b9f6220/Default/Segmentation": 0,
-    "frag": 1365,
+    "frag": 1190,
     "tmp-render/chrome-profile-93e47d660f644158849870278b9bd82e/Default/optimization_guide_hint_cache_store/LOG": 0,
     "tmp-render/chrome-profile-1b75955ad0804183a99f2edba619aae7/Default/shared_proto_db/CURRENT": 2,
     "tmp-render/chrome-profile-f07652f0639a4a94ac64d260a4c5ae42/Default/Preferences": 2,
@@ -1301,7 +1298,7 @@
     "tmp-render/chrome-profile-3290a3f876bc4b6b91f0d1a1a0f6bbb1/Default/ServerCertificate-journal": 0,
     "tmp-render/chrome-profile-f07652f0639a4a94ac64d260a4c5ae42/Default/PersistentOriginTrials/LOCK": 0,
     "tmp-render/chrome-profile-1bcdfbdc0ee644f69c3d14735b9f6220/Default/shared_proto_db/LOCK": 0,
-    "png": 9,
+    "png": 3,
     "tmp-render/chrome-profile-be1d796f91174442be03dee9799bcce3/Default/Shared": 0,
     "readme": 16,
     "tmp-render/chrome-profile/Default/Network/Network": 2,
@@ -1569,11 +1566,10 @@
     "tmp-render/chrome-profile-4598e58422ce48b7b56acff64ce2feab/Default/ServerCertificate-journal": 0,
     "webmanifest": 0,
     "tmp-render/chrome-profile-7984088a000a417db0be9c7c426ac064/Default/shared_proto_db/LOG": 4,
-    "fsh": 3855,
+    "fsh": 2310,
     "9/src/main/java/{com/github/haedus_industries/calculation/impl": 2,
     "tmp-render/chrome-profile-93e47d660f644158849870278b9bd82e/Default/Preferences": 2,
     "tmp-render/chrome-profile-1f4a448ea0fd4e869bf4364f83126a8d/Default/shared_proto_db/metadata/CURRENT": 2,
-    "ogg": 0,
     "tmp-render/chrome-profile/Default/Extension": 36,
     "tmp-render/chrome-profile-1f4a448ea0fd4e869bf4364f83126a8d/Default/LOG": 0,
     "tmp-render/chrome-profile-7984088a000a417db0be9c7c426ac064/Default/History-journal": 0,
@@ -1606,15 +1602,15 @@
     },
     {
       "name": "C++",
-      "bytes": 459738580,
+      "bytes": 459850914,
       "percentage": 24.2,
-      "lines": 11493465
+      "lines": 11496273
     },
     {
       "name": "Java",
-      "bytes": 415102113,
+      "bytes": 415193173,
       "percentage": 21.8,
-      "lines": 10377553
+      "lines": 10379829
     },
     {
       "name": "C",
@@ -1630,15 +1626,15 @@
     },
     {
       "name": "TypeScript",
-      "bytes": 37976126,
+      "bytes": 38162036,
       "percentage": 2,
-      "lines": 949403
+      "lines": 954051
     },
     {
       "name": "Python",
-      "bytes": 31418549,
+      "bytes": 31420931,
       "percentage": 1.7,
-      "lines": 785464
+      "lines": 785523
     },
     {
       "name": "MLIR",
@@ -1648,15 +1644,15 @@
     },
     {
       "name": "HTML",
-      "bytes": 16561293,
+      "bytes": 16562172,
       "percentage": 0.9,
-      "lines": 414032
+      "lines": 414054
     },
     {
       "name": "JavaScript",
-      "bytes": 15606806,
+      "bytes": 15606948,
       "percentage": 0.8,
-      "lines": 390170
+      "lines": 390174
     },
     {
       "name": "Fortran",
@@ -1666,9 +1662,9 @@
     },
     {
       "name": "GLSL",
-      "bytes": 5127491,
+      "bytes": 5126941,
       "percentage": 0.3,
-      "lines": 128187
+      "lines": 128174
     },
     {
       "name": "Objective-C",
@@ -1678,15 +1674,15 @@
     },
     {
       "name": "CSS",
-      "bytes": 4133489,
+      "bytes": 4146224,
       "percentage": 0.2,
-      "lines": 103337
+      "lines": 103656
     },
     {
       "name": "CMake",
-      "bytes": 3859049,
+      "bytes": 3862435,
       "percentage": 0.2,
-      "lines": 96476
+      "lines": 96561
     },
     {
       "name": "FIRRTL",
@@ -1702,9 +1698,9 @@
     },
     {
       "name": "Shell",
-      "bytes": 1252176,
+      "bytes": 1253383,
       "percentage": 0.1,
-      "lines": 31304
+      "lines": 31335
     },
     {
       "name": "Objective-C++",
@@ -1809,12 +1805,6 @@
       "lines": 3184
     },
     {
-      "name": "Vue",
-      "bytes": 126565,
-      "percentage": 0,
-      "lines": 3164
-    },
-    {
       "name": "Xtend",
       "bytes": 117166,
       "percentage": 0,
@@ -1873,6 +1863,12 @@
       "bytes": 59403,
       "percentage": 0,
       "lines": 1485
+    },
+    {
+      "name": "Vue",
+      "bytes": 52383,
+      "percentage": 0,
+      "lines": 1310
     },
     {
       "name": "Julia",
@@ -2228,10 +2224,10 @@
       "topics": [],
       "createdAt": "2022-08-28T11:33:33Z",
       "updatedAt": "2026-11-12T12:34:38Z",
-      "pushedAt": "2026-12-17T02:01:10Z",
-      "commits": 3752,
+      "pushedAt": "2026-12-20T15:01:42Z",
+      "commits": 3777,
       "languages": {
-        "GLSL": 1858400,
+        "GLSL": 1857850,
         "Python": 25219,
         "Shell": 3146
       }
@@ -2453,13 +2449,13 @@
       "topics": [],
       "createdAt": "2026-12-14T15:01:13Z",
       "updatedAt": "2026-12-14T15:01:25Z",
-      "pushedAt": "2026-12-15T04:00:43Z",
-      "commits": 6,
+      "pushedAt": "2026-12-19T16:11:01Z",
+      "commits": 17,
       "languages": {
-        "TypeScript": 300641,
-        "Java": 190529,
+        "TypeScript": 318259,
+        "Java": 263442,
         "CSS": 16590,
-        "Shell": 15006,
+        "Shell": 15181,
         "GLSL": 7629,
         "HTML": 2530
       }
@@ -2499,13 +2495,13 @@
       "topics": [],
       "createdAt": "2026-11-22T01:45:58Z",
       "updatedAt": "2026-12-14T14:30:43Z",
-      "pushedAt": "2026-12-17T04:19:04Z",
-      "commits": 93,
+      "pushedAt": "2026-12-21T03:51:32Z",
+      "commits": 109,
       "languages": {
-        "Java": 7041919,
-        "C++": 999083,
-        "CMake": 37421,
-        "Shell": 4483,
+        "Java": 7060066,
+        "C++": 1111417,
+        "CMake": 40807,
+        "Shell": 2707,
         "Assembly": 2047,
         "C": 1013,
         "PowerShell": 221
@@ -2647,17 +2643,16 @@
       "isFork": false,
       "stars": 0,
       "forks": 0,
-      "language": "Vue",
+      "language": "TypeScript",
       "topics": [],
       "createdAt": "2025-10-04T05:43:20Z",
-      "updatedAt": "2026-07-28T12:08:49Z",
-      "pushedAt": "2026-07-28T12:06:51Z",
-      "commits": 28,
+      "updatedAt": "2026-12-20T16:33:17Z",
+      "pushedAt": "2026-12-20T15:57:28Z",
+      "commits": 30,
       "languages": {
-        "Vue": 74182,
-        "TypeScript": 39457,
-        "CSS": 13828,
-        "HTML": 918
+        "TypeScript": 50069,
+        "CSS": 26563,
+        "HTML": 1797
       }
     },
     {
@@ -3595,17 +3590,17 @@
       "topics": [],
       "createdAt": "2026-11-14T14:56:49Z",
       "updatedAt": "2026-12-02T15:43:23Z",
-      "pushedAt": "2026-12-12T22:20:19Z",
-      "commits": 7993,
+      "pushedAt": "2026-12-19T23:50:24Z",
+      "commits": 8007,
       "languages": {
-        "TypeScript": 31554844,
+        "TypeScript": 31712524,
         "HTML": 3156391,
-        "JavaScript": 570083,
+        "JavaScript": 570225,
         "CSS": 188832,
         "Swift": 141906,
-        "Python": 50637,
+        "Python": 53019,
         "C": 39141,
-        "Shell": 35641,
+        "Shell": 38449,
         "PowerShell": 33715,
         "Nix": 6991,
         "Objective-C": 5876,
@@ -3910,6 +3905,23 @@
       }
     },
     {
+      "name": "ISEF",
+      "fullName": "neilhuang007/ISEF",
+      "description": "resaerch project on clinoforms for my ISEF project",
+      "url": "https://github.com/neilhuang007/ISEF",
+      "isPrivate": true,
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "language": null,
+      "topics": [],
+      "createdAt": "2026-12-21T03:39:05Z",
+      "updatedAt": "2026-12-21T03:39:07Z",
+      "pushedAt": "2026-12-21T03:39:07Z",
+      "commits": 1,
+      "languages": {}
+    },
+    {
       "name": "Kernal-Injector",
       "fullName": "neilhuang007/Kernal-Injector",
       "description": "State Of the art kernal Injector exploiting Dell driver exploit",
@@ -4071,8 +4083,8 @@
       "topics": [],
       "createdAt": "2025-09-25T21:24:21Z",
       "updatedAt": "2026-11-08T04:58:50Z",
-      "pushedAt": "2026-12-16T11:00:07Z",
-      "commits": 90,
+      "pushedAt": "2026-12-20T04:01:16Z",
+      "commits": 91,
       "languages": {}
     },
     {
@@ -4214,8 +4226,8 @@
       "topics": [],
       "createdAt": "2025-07-08T17:52:33Z",
       "updatedAt": "2026-11-09T04:34:54Z",
-      "pushedAt": "2026-12-13T11:36:28Z",
-      "commits": 115,
+      "pushedAt": "2026-12-17T04:37:02Z",
+      "commits": 116,
       "languages": {
         "JavaScript": 190566,
         "CSS": 123941,
@@ -5074,5 +5086,5 @@
       }
     }
   ],
-  "_syncedAt": "2026-12-17T04:36:31.953Z"
+  "_syncedAt": "2026-12-21T03:54:22.679Z"
 }
