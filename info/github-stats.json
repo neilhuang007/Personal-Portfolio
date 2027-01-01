@@ -6,16 +6,16 @@
     "followers": 6,
     "following": 4,
     "publicRepos": 50,
-    "privateRepos": 64,
+    "privateRepos": 66,
     "createdAt": "2022-04-01T02:54:00Z"
   },
   "stats": {
-    "totalRepos": 140,
+    "totalRepos": 142,
     "userCommits": 2982,
     "totalCommits": 6718,
-    "githubApiCommits": 46591,
+    "githubApiCommits": 46643,
     "totalLines": 7396348,
-    "totalBytes": 1907497560,
+    "totalBytes": 1930791265,
     "clocTotalLines": 7396348,
     "clocLanguageCount": 1579
   },
@@ -1604,32 +1604,38 @@
     {
       "name": "LLVM",
       "bytes": 499800960,
-      "percentage": 26.2,
+      "percentage": 25.9,
       "lines": 12495024
     },
     {
       "name": "C++",
-      "bytes": 459999137,
-      "percentage": 24.1,
-      "lines": 11499978
+      "bytes": 460012047,
+      "percentage": 23.8,
+      "lines": 11500301
     },
     {
       "name": "Java",
-      "bytes": 416231257,
-      "percentage": 21.8,
-      "lines": 10405781
+      "bytes": 415830838,
+      "percentage": 21.5,
+      "lines": 10395771
     },
     {
       "name": "C",
-      "bytes": 246548247,
-      "percentage": 12.9,
-      "lines": 6163706
+      "bytes": 246971378,
+      "percentage": 12.8,
+      "lines": 6174284
     },
     {
       "name": "Assembly",
       "bytes": 120453286,
-      "percentage": 6.3,
+      "percentage": 6.2,
       "lines": 3011332
+    },
+    {
+      "name": "HTML",
+      "bytes": 39750861,
+      "percentage": 2.1,
+      "lines": 993772
     },
     {
       "name": "TypeScript",
@@ -1639,21 +1645,15 @@
     },
     {
       "name": "Python",
-      "bytes": 34000694,
+      "bytes": 34084377,
       "percentage": 1.8,
-      "lines": 850017
+      "lines": 852109
     },
     {
       "name": "MLIR",
       "bytes": 16977998,
       "percentage": 0.9,
       "lines": 424450
-    },
-    {
-      "name": "HTML",
-      "bytes": 16582078,
-      "percentage": 0.9,
-      "lines": 414552
     },
     {
       "name": "JavaScript",
@@ -1669,9 +1669,9 @@
     },
     {
       "name": "GLSL",
-      "bytes": 5126416,
+      "bytes": 5128240,
       "percentage": 0.3,
-      "lines": 128160
+      "lines": 128206
     },
     {
       "name": "Objective-C",
@@ -1687,9 +1687,9 @@
     },
     {
       "name": "CMake",
-      "bytes": 3862752,
+      "bytes": 3866545,
       "percentage": 0.2,
-      "lines": 96569
+      "lines": 96664
     },
     {
       "name": "FIRRTL",
@@ -2231,10 +2231,10 @@
       "topics": [],
       "createdAt": "2022-08-28T11:33:33Z",
       "updatedAt": "2026-11-12T12:34:38Z",
-      "pushedAt": "2026-12-28T20:32:33Z",
-      "commits": 3799,
+      "pushedAt": "2026-12-31T12:57:19Z",
+      "commits": 3803,
       "languages": {
-        "GLSL": 1857325,
+        "GLSL": 1859149,
         "Python": 25219,
         "Shell": 3146
       }
@@ -2502,11 +2502,11 @@
       "topics": [],
       "createdAt": "2026-11-22T01:45:58Z",
       "updatedAt": "2026-12-14T14:30:43Z",
-      "pushedAt": "2026-12-29T05:25:34Z",
-      "commits": 173,
+      "pushedAt": "2027-01-01T04:51:50Z",
+      "commits": 205,
       "languages": {
-        "Java": 8098150,
-        "C++": 1259640,
+        "Java": 7694029,
+        "C++": 1272550,
         "CMake": 41124,
         "Shell": 2707,
         "Assembly": 2047,
@@ -2838,7 +2838,7 @@
       "topics": [],
       "createdAt": "2025-11-08T12:01:28Z",
       "updatedAt": "2026-10-24T03:07:33Z",
-      "pushedAt": "2026-12-26T05:23:08Z",
+      "pushedAt": "2026-12-30T01:56:14Z",
       "commits": 1215,
       "languages": {
         "Java": 15690291,
@@ -3197,6 +3197,27 @@
         "Java": 98566,
         "Python": 3909,
         "Batchfile": 368
+      }
+    },
+    {
+      "name": "vmbridge",
+      "fullName": "Haedus-Industries/vmbridge",
+      "description": null,
+      "url": "https://github.com/Haedus-Industries/vmbridge",
+      "isPrivate": true,
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "language": "C",
+      "topics": [],
+      "createdAt": "2026-12-30T14:19:40Z",
+      "updatedAt": "2026-12-30T14:19:52Z",
+      "pushedAt": "2026-12-30T15:31:19Z",
+      "commits": 2,
+      "languages": {
+        "C": 423131,
+        "CMake": 3793,
+        "Java": 3702
       }
     },
     {
@@ -3920,17 +3941,17 @@
       "isFork": false,
       "stars": 0,
       "forks": 0,
-      "language": "Python",
+      "language": "HTML",
       "topics": [],
       "createdAt": "2026-12-21T03:39:05Z",
-      "updatedAt": "2026-12-21T05:16:19Z",
-      "pushedAt": "2026-12-29T05:42:19Z",
-      "commits": 45,
+      "updatedAt": "2026-12-31T03:15:57Z",
+      "pushedAt": "2026-12-31T04:00:11Z",
+      "commits": 55,
       "languages": {
-        "Python": 2579451,
+        "HTML": 23188689,
+        "Python": 2663134,
         "Fortran": 185065,
         "JavaScript": 30750,
-        "HTML": 19906,
         "PowerShell": 17732,
         "C": 10364,
         "CSS": 6059,
@@ -4100,7 +4121,7 @@
       "topics": [],
       "createdAt": "2025-09-25T21:24:21Z",
       "updatedAt": "2026-11-08T04:58:50Z",
-      "pushedAt": "2026-12-28T04:50:02Z",
+      "pushedAt": "2026-12-31T05:00:59Z",
       "commits": 92,
       "languages": {}
     },
@@ -4243,8 +4264,8 @@
       "topics": [],
       "createdAt": "2025-07-08T17:52:33Z",
       "updatedAt": "2026-11-09T04:34:54Z",
-      "pushedAt": "2026-12-25T04:35:36Z",
-      "commits": 118,
+      "pushedAt": "2026-12-29T05:53:10Z",
+      "commits": 119,
       "languages": {
         "JavaScript": 190566,
         "CSS": 123941,
@@ -4655,6 +4676,23 @@
       }
     },
     {
+      "name": "Battlecode2027",
+      "fullName": "xia-mc/Battlecode2027",
+      "description": null,
+      "url": "https://github.com/xia-mc/Battlecode2027",
+      "isPrivate": true,
+      "isFork": false,
+      "stars": 0,
+      "forks": 0,
+      "language": null,
+      "topics": [],
+      "createdAt": "2026-12-25T14:44:16Z",
+      "updatedAt": "2027-01-01T05:16:47Z",
+      "pushedAt": "2027-01-01T04:16:44Z",
+      "commits": 3,
+      "languages": {}
+    },
+    {
       "name": ".github",
       "fullName": "yapeteam/.github",
       "description": null,
@@ -4700,7 +4738,7 @@
       "language": "Java",
       "topics": [],
       "createdAt": "2023-08-05T02:49:03Z",
-      "updatedAt": "2026-11-06T16:29:57Z",
+      "updatedAt": "2026-12-29T09:10:05Z",
       "pushedAt": "2026-02-20T10:14:59Z",
       "commits": 45,
       "languages": {
@@ -5056,7 +5094,7 @@
     {
       "name": "YolBi_Lite_Recode",
       "fullName": "yapeteam/YolBi_Lite_Recode",
-      "description": "热注入框架 现已迁移至https://github.com/yapeteam/OpenYolBi",
+      "description": "热注入���架 现已迁移至https://github.com/yapeteam/OpenYolBi",
       "url": "https://github.com/yapeteam/YolBi_Lite_Recode",
       "isPrivate": false,
       "isFork": false,
@@ -5103,5 +5141,5 @@
       }
     }
   ],
-  "_syncedAt": "2026-12-29T05:52:39.063Z"
+  "_syncedAt": "2027-01-01T05:17:49.561Z"
 }
